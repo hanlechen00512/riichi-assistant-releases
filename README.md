@@ -1,4 +1,4 @@
-# 立直助手
+# 科学麻将死路一条
 
 [下载最新版本](https://github.com/hanlechen00512/riichi-assistant-releases/releases/latest) · [历史版本](https://github.com/hanlechen00512/riichi-assistant-releases/releases)
 
